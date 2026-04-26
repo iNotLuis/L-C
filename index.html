@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Para Camila Jimeno 💜</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="decoracion decoracion-1"></div>
+  <div class="decoracion decoracion-2"></div>
+  <div class="decoracion decoracion-3"></div>
+
+  <div class="cascada-nubecitas" id="cascadaNubecitas"></div>
+
+  <section class="pantalla activa" id="inicio">
+    <div class="brillos"></div>
+
+    <div class="carta">
+      <div class="marco-carta">
+        <span class="adorno adorno-1">✦</span>
+        <span class="adorno adorno-2">❀</span>
+        <span class="adorno adorno-3">✦</span>
+        <span class="adorno adorno-4">❀</span>
+
+        <p class="subtitulo">Una carta para ti</p>
+        <h1>Para la mujer de mi vida,<br>Camila Jimeno 💜</h1>
+        <p class="frase">Con todo mi amor, mi vida...</p>
+        <button class="btn-corazon" id="abrirCarta" type="button" aria-label="Abrir carta">💜</button>
+      </div>
+    </div>
+
+    <footer>
+      <p>© Luis Restrepo.</p>
+      <p>Esto lo hago con mucho amor para ti 💜</p>
+    </footer>
+  </section>
+
+  <section class="pantalla" id="disculpa">
+    <div class="mensaje">
+      <span class="adorno adorno-1">✦</span>
+      <span class="adorno adorno-2">❀</span>
+      <span class="adorno adorno-3">✦</span>
+      <span class="adorno adorno-4">❀</span>
+
+      <div class="linea-decorativa"></div>
+      <h2>Mi amor...</h2>
+      <p>
+        Sé que te hice mucho daño y de verdad me duele haberte lastimado.
+        Estoy muy, muy arrepentido, mi vida, y con todo mi corazón quiero pedirte perdón.
+        Tú eres muy importante para mí, mi amor, y deseo demostrarte con hechos que puedo hacerlo mejor.
+        ¿Me perdonas?
+      </p>
+
+      <button class="btn-musica" id="btnMusica" type="button">🎵 Escucha la canción</button>
+
+      <div class="botones" id="zonaBotones">
+        <button class="btn si" id="btnSi" type="button">Sí 💜</button>
+        <button class="btn no" id="btnNo" type="button">No</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="pantalla final" id="final">
+    <div class="fondo-corazones" id="fondoCorazones"></div>
+    <div class="destellos"></div>
+
+    <div class="final-grid">
+      <div class="marco-final">
+        <span class="adorno adorno-1">✦</span>
+        <span class="adorno adorno-2">❀</span>
+        <span class="adorno adorno-3">✦</span>
+        <span class="adorno adorno-4">❀</span>
+
+        <div class="corazon-animado"></div>
+        <h2>Te amoo mucho 💜</h2>
+        <p>
+          Gracias por todo lo que has hecho por mí.
+          Quiero que sepas que voy a pelear por tu amor y voy a esforzarme por recuperarte.
+          Si viste esta pantalla mi amor mandeme una foto y me dices que te parecio el regalo 💜
+        </p>
+        <p class="nota-nubecitas">
+          Las florecitas blancas se suponen que son nubecitas pero no di para hacerlas, este es mi mejor intento ajkkjaa 💜
+        </p>
+      </div>
+
+      <div class="marco-final carrusel-cuadro">
+        <span class="adorno adorno-1">✦</span>
+        <span class="adorno adorno-2">❀</span>
+        <span class="adorno adorno-3">✦</span>
+        <span class="adorno adorno-4">❀</span>
+
+        <h3>Nuestros recuerdos 💜</h3>
+
+        <div class="visor-media" id="visorMedia">
+          <p class="cargando-media">Cargando recuerdos...</p>
+        </div>
+
+        <div class="controles-media" id="controlesMedia"></div>
+
+        <div class="acciones-media">
+          <button class="mini-btn" id="anteriorMedia" type="button">⟨ Anterior</button>
+          <button class="mini-btn" id="siguienteMedia" type="button">Siguiente ⟩</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <audio id="musica" loop>
+    <source src="audio/cancion.mp3" type="audio/mpeg" />
+    Tu navegador no soporta audio.
+  </audio>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
